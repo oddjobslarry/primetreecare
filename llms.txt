@@ -21,10 +21,15 @@
 - [Storm Prep & Tree Support Systems](https://primetreecare.pages.dev/services/storm-prep-tree-support-systems): Cabling, bracing, and structural reinforcement ahead of severe weather.
 - [Tree & Shrub Fertilization](https://primetreecare.pages.dev/services/tree-shrub-fertilization): Soil-specific fertilization programs for Chicago's clay-heavy soil conditions.
 - [Tree Planting & Transplanting](https://primetreecare.pages.dev/services/tree-planting-transplanting): Species selection, planting, and transplanting services.
+- [Hazardous Tree Removal](https://primetreecare.pages.dev/services/hazardous-tree-removal): Risk assessment and removal of hazardous, leaning, and storm-damaged trees in Chicago.
+- [Land and Lot Clearing](https://primetreecare.pages.dev/services/land-and-lot-clearing): Tree and brush clearing for construction, renovation, and landscaping projects.
+- [Commercial Tree Care](https://primetreecare.pages.dev/services/commercial-tree-care): Maintenance plans, liability assessments, and scheduled tree care for HOAs, property managers, and commercial sites.
 
 ## Service Areas
 
 - [All Service Areas](https://primetreecare.pages.dev/service-areas/): Full list of Chicago-area communities served.
+- [Tree Service in Oakbrook Terrace, IL](https://primetreecare.pages.dev/service-areas/tree-service-oakbrook-terrace): ISA-certified tree service for Oakbrook Terrace, a DuPage County suburb west of Chicago.
+- [Tree Service in Willowbrook, IL](https://primetreecare.pages.dev/service-areas/tree-service-willowbrook): ISA-certified tree service for Willowbrook, a DuPage County suburb west of Chicago, including residential stump removal.
 - [Chicago, IL](https://primetreecare.pages.dev/service-areas/tree-service-chicago-il)
 - [South Side Chicago](https://primetreecare.pages.dev/service-areas/tree-service-south-side)
 - [North Side Chicago](https://primetreecare.pages.dev/service-areas/tree-service-north-side)
@@ -62,6 +67,8 @@
 - [Tree Law & Neighbor Disputes in Chicago](https://primetreecare.pages.dev/blog/tree-law-chicago-neighbor-disputes): Legal basics for tree disputes between neighboring properties.
 - [What to Plant Instead of Ash in Chicago](https://primetreecare.pages.dev/blog/what-to-plant-instead-of-ash-chicago): Replacement species recommendations after EAB losses.
 - [Why the Cheapest Tree Quote Is Risky](https://primetreecare.pages.dev/blog/why-the-cheapest-tree-quote-is-risky): What low-ball tree service quotes often leave out.
+- [Tree Removal Cost Chicago](https://primetreecare.pages.dev/blog/tree-removal-cost-chicago): Real Chicago tree removal price ranges by size and the factors that move the number.
+- [Tree Trimming Cost Chicago](https://primetreecare.pages.dev/blog/tree-trimming-cost-chicago): What tree trimming costs in Chicago and when trimming beats removal.
 
 ## Optional
 

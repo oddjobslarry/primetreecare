@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page Not Found | Prime Tree Care</title>
+<meta name="description" content="The page you are looking for has moved or no longer exists. Find tree services, guides, and service areas from the Prime Tree Care homepage.">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  >>
+<link rel="icon" href="https://primetreecare.pages.dev/images/prime-tree-care-chicago-il-logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --olive:#4F5D2F;
+    --forest:#263A24;
+    --olive-light:#7A8750;
+    --cream:#F5F2E8;
+    --beige:#D8CDB5;
+    --charcoal:#252823;
+    --gold:#C58A32;
+    --white:#FFFFFF;
+    --radius:14px;
+    --shadow: 0 12px 30px -14px rgba(38,58,36,0.35);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Open Sans', sans-serif;
+    color:var(--charcoal);
+    background:var(--white);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Montserrat', sans-serif;
+    color:var(--forest);
+    line-height:1.15;
+    letter-spacing:-0.01em;
+  }
+  a{ text-decoration:none; color:inherit; }
+  img{ max-width:100%; display:block; }
+  .container{ max-width:1200px; margin:0 auto; padding:0 24px; }
+  .eyebrow{
+    font-family:'Montserrat', sans-serif;
+    font-weight:700;
+    font-size:12.5px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--olive);
+  }
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    font-family:'Montserrat', sans-serif;
+    font-weight:600;
+    font-size:15px;
+    padding:15px 30px;
+    border-radius:8px;
+    border:2px solid transparent;
+    cursor:pointer;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease, color .18s ease;
+    white-space:nowrap;
+  }
+  .btn:focus-visible{ outline:3px solid var(--gold); outline-offset:2px; }
+  .btn-primary{ background:var(--olive); color:var(--white); }
+  .btn-primary:hover{ background:var(--forest); transform:translateY(-2px); box-shadow:var(--shadow); }
+  .btn-gold{ background:var(--gold); color:var(--forest); }
+  .btn-gold:hover{ background:#b57b28; transform:translateY(-2px); box-shadow:0 12px 30px -14px rgba(197,138,50,.55); }
+  .btn-outline{ border-color:var(--cream); color:var(--cream); background:transparent; }
+  .btn-outline:hover{ background:rgba(245,242,232,0.12); }
+  .btn-outline-dark{ border-color:var(--forest); color:var(--forest); background:transparent;}
+  .btn-outline-dark:hover{ background:var(--forest); color:var(--white); }
+
+  /* ===== Top utility bar ===== */
+  .topbar{
+    background:var(--forest);
+    color:var(--beige);
+    font-size:13px;
+    font-family:'Open Sans', sans-serif;
+  }
+  .topbar .container{
+    display:flex; justify-content:space-between; align-items:center;
+    padding-top:8px; padding-bottom:8px;
+  }
+  .topbar-left{ display:flex; gap:22px; align-items:center; flex-wrap:wrap; }
+  .topbar a{ color:var(--beige); }
+  .topbar a:hover{ color:var(--gold); }
+
+  /* ===== Header ===== */
+  header{
+    background:var(--white);
+    border-bottom:1px solid var(--beige);
+    position:sticky; top:0; z-index:100;
+  }
+  .nav-wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 0;
+  }
+  .logo{ display:flex; align-items:center; gap:12px; }
+  .logo img{ height:52px; width:auto; }
+  .logo-text{ font-family:'Montserrat', sans-serif; }
+  .logo-text .name{ font-weight:800; font-size:19px; color:var(--forest); display:block; letter-spacing:-0.01em; }
+  .logo-text .tag{ font-weight:600; font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--olive); display:block; margin-top:1px; }
+
+  nav.primary-nav{ display:flex; gap:34px; }
+  nav.primary-nav a{
+    font-family:'Montserrat', sans-serif;
+    font-weight:600;
+    font-size:14.5px;
+    color:var(--charcoal);
+    position:relative;
+    padding:6px 0;
+  }
+  nav.primary-nav a:hover{ color:var(--olive); }
+
+  .header-actions{ display:flex; align-items:center; gap:22px; }
+  .header-phone{ display:flex; align-items:center; gap:10px; }
+  .header-phone .ph-icon{
+    width:38px; height:38px; border-radius:50%;
+    background:var(--cream); display:flex; align-items:center; justify-content:center;
+    color:var(--olive); flex-shrink:0;
+  }
+  .header-phone .ph-text{ font-family:'Montserrat',sans-serif; line-height:1.2; }
+  .header-phone .ph-label{ font-size:11px; color:var(--olive-light); font-weight:600; text-transform:uppercase; letter-spacing:.06em; }
+  .header-phone .ph-num{ font-size:16px; font-weight:700; color:var(--forest); }
+
+  .mobile-toggle{ display:none; background:none; border:none; cursor:pointer; }
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;
+    min-height:640px;
+    display:flex; align-items:center;
+    background-image: linear-gradient(120deg, rgba(19,29,17,0.88) 0%, rgba(38,58,36,0.78) 45%, rgba(38,58,36,0.55) 100%), url('https://primetreecare.pages.dev/images/chicago-tree-care-prime-tree-care-back-ground-pic.webp');
+    background-size:cover;
+    background-position:center;
+    color:var(--white);
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute; left:0; right:0; bottom:-1px; height:70px;
+    background:var(--white);
+    clip-path: polygon(0 100%, 100% 100%, 100% 40%, 0 100%);
+  }
+  .hero-inner{ padding:120px 0 140px; position:relative; z-index:2; max-width:680px; }
+  .hero-badge{
+    display:inline-flex; align-items:center; gap:8px;
+    background:rgba(245,242,232,0.12);
+    border:1px solid rgba(245,242,232,0.35);
+    color:var(--beige);
+    font-family:'Montserrat',sans-serif;
+    font-weight:600; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase;
+    padding:8px 16px; border-radius:100px;
+    margin-bottom:26px;
+  }
+  .hero h1{
+    color:var(--white);
+    font-size:52px;
+    font-weight:800;
+    margin-bottom:22px;
+  }
+  .hero p.lead{
+    font-size:18px;
+    color:var(--beige);
+    max-width:520px;
+    margin-bottom:36px;
+  }
+  .hero-ctas{ display:flex; gap:16px; flex-wrap:wrap; margin-bottom:44px; }
+  .hero-stats{ display:flex; gap:38px; flex-wrap:wrap; }
+  .hero-stat .num{ font-family:'Montserrat',sans-serif; font-weight:800; font-size:26px; color:var(--white); }
+  .hero-stat .lbl{ font-size:12.5px; color:var(--beige); letter-spacing:.03em; }
+
+  /* ===== Trust strip ===== */
+  .trust-strip{
+    background:var(--cream);
+    border-bottom:1px solid var(--beige);
+  }
+  .trust-strip .container{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:22px 24px; flex-wrap:wrap; gap:18px;
+  }
+  .trust-item{ display:flex; align-items:center; gap:10px; font-family:'Montserrat',sans-serif; font-weight:600; font-size:13.5px; color:var(--forest); }
+  .trust-item svg{ color:var(--olive); flex-shrink:0; }
+
+  /* ===== Section shared ===== */
+  section{ padding:96px 0; }
+  .section-head{ max-width:640px; margin-bottom:56px; }
+  .section-head.center{ margin-left:auto; margin-right:auto; text-align:center; }
+  .section-head h2{ font-size:38px; font-weight:800; margin-top:12px; }
+  .section-head p{ margin-top:16px; color:#5b5f52; font-size:16.5px; }
+  .bg-cream{ background:var(--cream); }
+  .bg-forest{ background:var(--forest); color:var(--cream); }
+
+  /* ===== Services ===== */
+  .services-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:24px;
+  }
+  .service-card{
+    background:var(--white);
+    border:1px solid var(--beige);
+    border-radius:var(--radius);
+    overflow:hidden;
+    transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .service-card:hover{ transform:translateY(-6px); box-shadow:var(--shadow); border-color:var(--olive-light); }
+  .service-card .card-media{
+    position:relative;
+    height:190px;
+    overflow:hidden;
+  }
+  .service-card .card-media img{
+    width:100%; height:100%; object-fit:cover;
+    transition:transform .5s ease;
+  }
+  .service-card:hover .card-media img{ transform:scale(1.06); }
+  .service-card .card-media .emergency-tag{
+    position:absolute; top:14px; left:14px; margin:0;
+  }
+  .service-card .card-body{ padding:24px 26px 26px; }
+  .service-card .icon{
+    width:40px; height:40px; border-radius:10px;
+    background:var(--cream);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--olive);
+    margin-bottom:14px;
+  }
+  .service-card.emergency .icon{ background:#fbeedd; color:var(--gold); }
+  .service-card h3{ font-size:18px; margin-bottom:10px; }
+  .service-card p{ font-size:14.5px; color:#5b5f52; margin-bottom:16px; }
+  .service-card .learn{
+    font-family:'Montserrat',sans-serif; font-weight:700; font-size:13px;
+    color:var(--olive); display:inline-flex; align-items:center; gap:6px;
+  }
+  .service-card:hover .learn{ color:var(--gold); }
+  .emergency-tag{
+    display:inline-block; font-family:'Montserrat',sans-serif; font-weight:700; font-size:11px;
+    letter-spacing:.06em; text-transform:uppercase; color:var(--gold);
+    background:#fbeedd; padding:4px 10px; border-radius:100px; margin-bottom:14px;
+  }
+
+  /* ===== Why choose / feature ===== */
+  .feature-split{
+    display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center;
+  }
+  .feature-split img{ border-radius:var(--radius); box-shadow:var(--shadow); }
+  .feature-list{ display:flex; flex-direction:column; gap:24px; margin-top:32px; }
+  .feature-list-item{ display:flex; gap:16px; }
+  .feature-list-item .num{
+    font-family:'Montserrat',sans-serif; font-weight:800; color:var(--gold); font-size:15px;
+    width:34px; height:34px; border-radius:50%; border:2px solid var(--gold);
+    display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  }
+  .feature-list-item h4{ font-size:16.5px; margin-bottom:4px; }
+  .feature-list-item p{ font-size:14.5px; color:#5b5f52; }
+
+  /* ===== Process ===== */
+  .process-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:0; position:relative; }
+  .process-step{ text-align:left; padding:0 20px 0 0; position:relative; }
+  .process-step .step-num{
+    font-family:'Montserrat',sans-serif; font-weight:800; font-size:44px; color:var(--olive-light);
+    opacity:.5; margin-bottom:12px;
+  }
+  .process-step h4{ font-size:16.5px; margin-bottom:8px; }
+  .process-step p{ font-size:14px; color:var(--beige); }
+  .process-line{
+    position:absolute; top:26px; left:0; right:0; height:2px; background:rgba(245,242,232,0.18);
+    z-index:0;
+  }
+
+  /* ===== Service area ===== */
+  .area-wrap{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start; }
+  .zip-groups{ display:flex; flex-direction:column; gap:22px; margin-top:24px; }
+  .zip-group h4{ font-family:'Montserrat',sans-serif; font-size:14px; color:var(--olive); margin-bottom:10px; text-transform:uppercase; letter-spacing:.04em; }
+  .zip-pills{ display:flex; flex-wrap:wrap; gap:8px; }
+  .zip-pills span{
+    background:var(--cream); border:1px solid var(--beige); color:var(--charcoal);
+    font-size:12.5px; font-family:'Montserrat',sans-serif; font-weight:600;
+    padding:6px 12px; border-radius:100px;
+  }
+  .neighborhoods{ font-size:14.5px; color:#5b5f52; margin-top:16px; line-height:1.9; }
+  .map-embed{ border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); border:1px solid var(--beige); }
+  .map-embed iframe{ width:100%; height:420px; border:0; display:block; }
+
+  /* ===== Testimonials ===== */
+  .testimonial-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .testimonial-card{
+    background:var(--white); border:1px solid var(--beige); border-radius:var(--radius);
+    padding:30px; display:flex; flex-direction:column; gap:18px;
+  }
+  .stars{ color:var(--gold); font-size:15px; letter-spacing:2px; }
+  .testimonial-card p{ font-size:14.5px; color:var(--charcoal); font-style:italic; }
+  .testimonial-author{ display:flex; align-items:center; gap:12px; margin-top:auto; }
+  .avatar{
+    width:42px; height:42px; border-radius:50%; background:var(--olive);
+    color:var(--white); font-family:'Montserrat',sans-serif; font-weight:700; font-size:14px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .testimonial-author .who{ font-family:'Montserrat',sans-serif; font-weight:700; font-size:14px; color:var(--forest); }
+  .testimonial-author .where{ font-size:12.5px; color:#7a7d70; }
+
+  /* ===== CTA band ===== */
+  .cta-band{
+    background: linear-gradient(120deg, var(--forest), #1b2a19);
+    color:var(--white);
+    border-radius:20px;
+    padding:64px 56px;
+    display:flex; align-items:center; justify-content:space-between; gap:32px; flex-wrap:wrap;
+  }
+  .cta-band h3{ color:var(--white); font-size:30px; max-width:480px; }
+  .cta-band p{ color:var(--beige); margin-top:10px; max-width:480px; }
+  .cta-actions{ display:flex; gap:16px; flex-wrap:wrap; }
+
+  /* ===== Footer ===== */
+  footer{ background:var(--forest); color:var(--beige); padding-top:72px; }
+  .footer-grid{ display:grid; grid-template-columns:1.4fr 1fr 1fr 1.2fr; gap:48px; padding-bottom:56px; border-bottom:1px solid rgba(245,242,232,0.14); }
+  .footer-logo{ display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+  .footer-logo img{ height:46px; }
+  .footer-logo .name{ font-family:'Montserrat',sans-serif; font-weight:800; color:var(--white); font-size:18px; }
+  footer p{ font-size:14px; line-height:1.8; color:var(--beige); }
+  footer h5{ font-family:'Montserrat',sans-serif; font-size:13.5px; font-weight:700; color:var(--white); text-transform:uppercase; letter-spacing:.06em; margin-bottom:18px; }
+  footer ul{ list-style:none; display:flex; flex-direction:column; gap:11px; }
+  footer ul a{ font-size:14px; color:var(--beige); }
+  footer ul a:hover{ color:var(--gold); }
+  .footer-bottom{ display:flex; justify-content:space-between; padding:24px 0; font-size:13px; color:#9aa38e; flex-wrap:wrap; gap:12px; }
+  .footer-bottom a{ color:#9aa38e; }
+  .footer-bottom a:hover{ color:var(--gold); }
+
+  /* ===== Sticky mobile call bar ===== */
+  .mobile-call-bar{ display:none; }
+
+  @media (max-width: 1024px){
+    .services-grid{ grid-template-columns:repeat(2,1fr); }
+    .feature-split{ grid-template-columns:1fr; }
+    .process-grid{ grid-template-columns:repeat(2,1fr); row-gap:40px; }
+    .process-line{ display:none; }
+    .area-wrap{ grid-template-columns:1fr; }
+    .testimonial-grid{ grid-template-columns:1fr; }
+    .footer-grid{ grid-template-columns:1fr 1fr; row-gap:40px; }
+    .hero h1{ font-size:42px; }
+  }
+  @media (max-width: 760px){
+    nav.primary-nav{ display:none; }
+    .header-phone .ph-text{ display:none; }
+    .services-grid{ grid-template-columns:1fr; }
+    .hero-inner{ padding:80px 0 110px; }
+    .hero h1{ font-size:34px; }
+    .hero-stats{ gap:24px; }
+    .cta-band{ flex-direction:column; text-align:center; padding:44px 28px; }
+    .cta-band h3{ margin:0 auto; }
+    .footer-grid{ grid-template-columns:1fr; }
+    section{ padding:64px 0; }
+    .topbar-left{ gap:14px; }
+    .mobile-call-bar{
+      display:flex; position:fixed; bottom:0; left:0; right:0; z-index:200;
+      background:var(--forest); padding:12px 16px; gap:12px;
+      box-shadow:0 -8px 24px rgba(0,0,0,0.2);
+    }
+    .mobile-call-bar .btn{ flex:1; }
+    body{ padding-bottom:70px; }
+  }
+</style>
+
+
+  <meta name="robots" content="noindex"></head>
+<body>
+<header>
+  <div class="container nav-wrap">
+    <a href="#" class="logo">
+      <img src="https://primetreecare.pages.dev/images/prime-tree-care-chicago-il-logo.webp" alt="Prime Tree Care logo">
+      <span class="logo-text">
+        <span class="name">Prime Tree Care</span>
+        <span class="tag">Chicago Arborists</span>
+      </span>
+    </a>
+
+    <nav class="primary-nav">
+      <a href="/services/">Services</a>
+      <a href="#why-us">Why Prime</a>
+      <a href="#process">Our Process</a>
+      <a href="/service-areas/">Service Areas</a>
+      <a href="#reviews">Reviews</a>
+      <a href="/contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+17733028351" class="header-phone" aria-label="Call Prime Tree Care at (773) 302-8351">
+        <span class="ph-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </span>
+        <span class="ph-text">
+          <span class="ph-label">Call Us Now</span>
+          <span class="ph-num">(773) 302-8351</span>
+        </span>
+      </a>
+      <a href="/contact" class="btn btn-primary">Get a Free Estimate</a>
+      <button class="mobile-toggle" aria-label="Menu">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#263A24" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="block">
+    <div class="wrap">
+      <h1>Page Not Found</h1>
+      <p>The page you are looking for has moved or no longer exists. Use the links below to find what you need, or call us and we will point you in the right direction.</p>
+      <p><a href="https://primetreecare.pages.dev/">Back to Homepage</a> &middot; <a href="https://primetreecare.pages.dev/services/">Browse Tree Services</a> &middot; <a href="https://primetreecare.pages.dev/service-areas/">Service Areas</a> &middot; <a href="tel:+17733028351">Call (773) 302-8351</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="https://primetreecare.pages.dev/images/prime-tree-care-chicago-il-logo.webp" alt="Prime Tree Care logo">
+          <span class="name">Prime Tree Care</span>
+        </div>
+        <p>Professional, certified tree care serving Chicago and the surrounding suburbs — removal, trimming, health treatment, and emergency storm response.</p>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="/services/tree-removal">Tree Removal</a></li>
+          <li><a href="/services/tree-trimming-pruning">Tree Trimming & Pruning</a></li>
+          <li><a href="/services/stump-grinding">Stump Grinding</a></li>
+          <li><a href="/services/emergency-tree-removal">Emergency Tree Service</a></li>
+          <li><a href="/services/tree-health-inspection-treatment">Tree Health Treatment</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#why-us">Why Prime</a></li>
+          <li><a href="#process">Our Process</a></li>
+          <li><a href="/service-areas/">Service Areas</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <p>8811 W 87th St<br>Hickory Hills, IL 60457</p>
+        <p style="margin-top:10px;"><a href="tel:+17733028351" style="color:var(--gold); font-weight:700;">(773) 302-8351</a></p>
+        <p style="margin-top:10px;">Mon–Sat: 7:00 AM – 7:00 PM<br>24/7 Emergency Response</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Prime Tree Care Service. All rights reserved.</span>
+      <span><a href="/privacy-policy">Privacy Policy</a> · <a href="/terms-of-service">Terms of Service</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
